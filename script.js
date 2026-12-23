@@ -696,8 +696,9 @@ function vEx() {
 }
 function vConta() {
   const ss = [...S.sessions].sort((a, b) => (a.date < b.date ? 1 : -1));
-  return `<h2>Séries dos grupos secundários</h2><p class="mu">Cada série conta 1 série no grupo principal do exercício e esta fração em cada grupo secundário (ex.: o supino conta 1 de peito e 1/3 de tríceps e de ombro). Vale para a análise.</p>
-<select data-c="sec">${[2, 3, 4].map((n) => `<option value="${n}"${S.cfg.sec === n ? " selected" : ""}>1/${n} de série</option>`).join("")}</select>
+  return `<p class="mu">Nos ajude a manter o app com sua doação. Chave pix: </br><span>09aafc32-18a5-45e2-bc63-b512847c5a23</span></p>
+  <h2>Séries dos grupos secundários</h2><p class="mu">Quanto cada série deve contar para os músculos secundários ativados no exercício?</p>
+  <select data-c="sec">${[2, 3, 4].map((n) => `<option value="${n}"${S.cfg.sec === n ? " selected" : ""}>1/${n} de série</option>`).join("")}</select>
 <h2>Exportar para análise no PC</h2><p class="mu">${S.sessions.length} treinos salvos. Último backup: ${S.lastExport || "nunca"}.</p>
 <div class="row"><button class="b" data-a="exp" data-k="csv" style="flex:1">Exportar CSV</button><button class="b g" data-a="exp" data-k="json" style="flex:1">Backup JSON</button></div>
 <h2>Restaurar backup</h2><input type="file" accept=".json" data-c="imp"><p class="mu">Restaurar substitui todos os dados do aparelho.</p>
